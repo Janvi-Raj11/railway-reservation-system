@@ -119,13 +119,11 @@ app/
 
 1️⃣ **Clone the repository**
 
-[//]: # (```bash)
+```bash
 
-[//]: # (#git clone https://github.com/khushi-s/railway-reservation-system.git)
-
-[//]: # (#cd railway-reservation-system)
-
-[//]: # (```)
+git clone https://github.com/Janvi-Raj11/railway-reservation-system.git
+cd railway-reservation-system
+```
 
 2️⃣ **Open in IntelliJ IDEA / VS Code**
 
