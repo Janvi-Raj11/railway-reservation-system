@@ -1,0 +1,27 @@
+[ {
+  "userId" : "U001",
+  "name" : "janvi",
+  "email" : "janvi@gmail.com",
+  "phoneNumber" : "7766804711",
+  "hashedPassword" : "$2a$12$PSz4ZQJHZhWSzwtUI0hqFO40QZYzwtCi.4eJCuXI9xMDDptV9zC.q",
+  "gender" : null,
+  "dateOfBirth" : null,
+  "address" : null,
+  "bookings" : [ ],
+  "loyaltyPoints" : 0,
+  "role" : "USER",
+  "accountStatus" : "ACTIVE"
+}, {
+  "userId" : "U002",
+  "name" : "ddfifyi",
+  "email" : "khushi@gmail.com",
+  "phoneNumber" : "7352350511",
+  "hashedPassword" : "$2a$12$IHbevoZa/zAp6u6oQ/dkc.d8QhLv6AzRDRyQNcx5smiaPrvRmqKCa",
+  "gender" : null,
+  "dateOfBirth" : null,
+  "address" : null,
+  "bookings" : [ ],
+  "loyaltyPoints" : 0,
+  "role" : "USER",
+  "accountStatus" : "ACTIVE"
+} ]

@@ -1,0 +1,84 @@
+[ {
+  "trainId" : "T001",
+  "trainNumber" : "12001",
+  "trainName" : "Shatabdi Express",
+  "sourceStation" : "New Delhi",
+  "destinationStation" : "Bhopal",
+  "stationList" : [ "New Delhi", "Agra Cantt", "Gwalior", "Jhansi", "Bhopal" ],
+  "schedule" : {
+    "New Delhi" : "06:00",
+    "Agra Cantt" : "07:45",
+    "Jhansi" : "10:15",
+    "Gwalior" : "09:00",
+    "Bhopal" : "12:30"
+  },
+  "totalSeats" : 800,
+  "availableSeats" : 242,
+  "seatLayout" : {
+    "S1-01" : true,
+    "S1-02" : false,
+    "S1-03" : true,
+    "S1-04" : true
+  },
+  "trainType" : "Superfast",
+  "coachType" : "AC Chair Car",
+  "ticketPrice" : 850.5,
+  "runningStatus" : true,
+  "operatingDays" : [ "Monday", "Wednesday", "Friday" ]
+}, {
+  "trainId" : "T002",
+  "trainNumber" : "12951",
+  "trainName" : "Mumbai Rajdhani",
+  "sourceStation" : "Mumbai Central",
+  "destinationStation" : "New Delhi",
+  "stationList" : [ "Mumbai Central", "Surat", "Vadodara", "Ratlam", "Kota", "New Delhi" ],
+  "schedule" : {
+    "Kota" : "02:30",
+    "New Delhi" : "08:15",
+    "Vadodara" : "20:00",
+    "Ratlam" : "23:15",
+    "Mumbai Central" : "16:00",
+    "Surat" : "18:30"
+  },
+  "totalSeats" : 1000,
+  "availableSeats" : 180,
+  "seatLayout" : {
+    "A1-03" : true,
+    "A1-04" : true,
+    "A1-01" : true,
+    "A1-02" : false
+  },
+  "trainType" : "Rajdhani",
+  "coachType" : "AC First Class",
+  "ticketPrice" : 3200.0,
+  "runningStatus" : true,
+  "operatingDays" : [ "Daily" ]
+}, {
+  "trainId" : "T003",
+  "trainNumber" : "12269",
+  "trainName" : "Chennai Duronto",
+  "sourceStation" : "Chennai Central",
+  "destinationStation" : "Hazrat Nizamuddin",
+  "stationList" : [ "Chennai Central", "Vijayawada", "Warangal", "Nagpur", "Bhopal", "Hazrat Nizamuddin" ],
+  "schedule" : {
+    "Chennai Central" : "06:40",
+    "Hazrat Nizamuddin" : "08:40",
+    "Vijayawada" : "11:00",
+    "Warangal" : "13:30",
+    "Nagpur" : "20:00",
+    "Bhopal" : "04:30"
+  },
+  "totalSeats" : 950,
+  "availableSeats" : 310,
+  "seatLayout" : {
+    "B1-03" : false,
+    "B1-02" : true,
+    "B1-04" : true,
+    "B1-01" : true
+  },
+  "trainType" : "Duronto",
+  "coachType" : "AC 2 Tier",
+  "ticketPrice" : 2750.0,
+  "runningStatus" : false,
+  "operatingDays" : [ "Tuesday", "Thursday", "Saturday" ]
+} ]

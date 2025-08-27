@@ -1,0 +1,13 @@
+# Ignore build files
+/build/
+/.gradle/
+/.idea/
+/out/
+*.class
+
+# Ignore IDE-specific files
+*.iml
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
